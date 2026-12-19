@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Polls admin</title>
+    <meta name="theme-color" content="#111318" />
+    <link rel="icon" href="/images/web-icon.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,400..700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="module" src="/js/admin.js"></script>
+  </head>
+  <body>
+    <form class="key-form" id="key-form" hidden>
+      <h1>Admin key</h1>
+      <input type="password" autocomplete="current-password" placeholder="Key" aria-label="Admin key" />
+      <p class="error" hidden>That key didn’t work.</p>
+      <button class="btn-filled" type="submit">Open admin</button>
+    </form>
+    <div class="admin" id="admin" hidden>
+      <header class="admin-header">
+        <div class="brand">
+          <img src="/images/web-icon.webp" alt="" />
+          <span>Polls admin</span>
+        </div>
+        <div class="meta">
+          <span id="phase"></span>
+          <span id="voters"></span>
+          <span class="status-dot" id="status" title="Connecting"></span>
+        </div>
+      </header>
+      <div class="poll-list" id="list"></div>
+      <div class="admin-footer">
+        <a class="btn-text" href="/present" target="_blank" rel="noopener">Presenter view</a>
+        <button class="btn-tonal" id="clear">Clear screen</button>
+        <button class="btn-text" id="reset-all">Reset everything</button>
+        <button class="btn-text" id="logout">Forget key</button>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>BreatheOSS polls</title>
+    <meta name="description" content="Vote live in the BreatheOSS talk at DevFest Jammu 2026." />
+    <meta name="theme-color" content="#111318" />
+    <link rel="icon" href="/images/web-icon.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,400..700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="module" src="/js/voter.js"></script>
+  </head>
+  <body>
+    <div class="voter">
+      <header class="voter-header">
+        <div class="brand">
+          <img src="/images/web-icon.webp" alt="" />
+          <span>BreatheOSS polls</span>
+        </div>
+        <span class="status-dot" id="status" title="Connecting"></span>
+      </header>
+      <main>
+        <section class="idle" id="idle">
+          <h1 id="idle-title">Connecting</h1>
+          <p id="idle-text">Hang on a second.</p>
+        </section>
+        <section id="poll" hidden>
+          <p class="eyebrow" id="eyebrow"></p>
+          <h1 id="question"></h1>
+          <div class="options" id="options"></div>
+          <div class="bars" id="results" hidden></div>
+          <p class="note" id="note"></p>
+        </section>
+      </main>
+      <footer>Live air quality for J&amp;K and Ladakh at <a href="https://breatheoss.app">breatheoss.app</a></footer>
+    </div>
+  </body>
+</html>

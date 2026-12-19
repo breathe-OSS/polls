@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Polls presenter</title>
+    <meta name="theme-color" content="#111318" />
+    <link rel="icon" href="/images/web-icon.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,400..700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="module" src="/js/present.js"></script>
+  </head>
+  <body>
+    <form class="key-form" id="key-form" hidden>
+      <h1>Presenter key</h1>
+      <input type="password" autocomplete="current-password" placeholder="Key" aria-label="Presenter key" />
+      <p class="error" hidden>That key didn’t work.</p>
+      <button class="btn-filled" type="submit">Open presenter view</button>
+    </form>
+    <div class="present idle-screen" id="screen" hidden>
+      <div class="present-main" id="main">
+        <p class="eyebrow" id="eyebrow"></p>
+        <h1 id="question">Scan to vote</h1>
+        <div class="bars" id="bars"></div>
+      </div>
+      <aside class="present-side">
+        <div class="qr-tile"><img src="/images/qr.svg" alt="QR code for polls.breatheoss.app" /></div>
+        <p class="present-url">polls.breatheoss.app</p>
+        <div class="stats" id="stats">
+          <strong id="votes">0</strong>
+          <span id="votes-label">votes</span>
+          <span id="voters"></span>
+        </div>
+      </aside>
+    </div>
+    <p class="present-hint" id="hint" hidden>
+      Right or Page Down steps through open, close and reveal. W clears the screen. F goes full screen. H hides this.
+    </p>
+  </body>
+</html>
