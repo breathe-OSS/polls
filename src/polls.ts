@@ -16,18 +16,14 @@ export const POLLS: Poll[] = [
     answer: 2,
   },
   {
-    question: 'What should air quality data be?',
-    options: [
-      'Paid, so the service can keep running',
-      'Free, but you sign up first',
-      'Free and open to everyone',
-    ],
-    answer: null,
-  },
-  {
     question: "How much of Jammu's PM2.5 this year came from Diwali night?",
     options: ['1%', '10%', '25%', '50%'],
     answer: 0,
+  },
+  {
+    question: "How much worse was Jammu's air in November than in April?",
+    options: ['2x', '4x', '6x', '10x'],
+    answer: 1,
   },
   {
     question: 'Where did we measure the worst month of air so far?',
